@@ -18,6 +18,10 @@ Note that your Step FROM clauses may use parameters. In the example above, note 
 
 ![img](https://adamosoftware.blob.core.windows.net/images/HOCS6KC5AG.png)
 
+Typically, you specify just the FROM and WHERE clause in your Steps, but sometimes you may need a CTE or two. This requires you to use a complete SELECT statement. To make this work in Data Migrator, you must use `SELECT {columns} FROM` somewhere in your statement. The `{columns}` token tells Data Migrator where to inject the Step's column names. You can then use any `WITH` block that your Step relies on.
+
+![img](https://adamosoftware.blob.core.windows.net/images/2MUUPMCCT3.png)
+
 In the course of a large migration, you will likely try and troubleshoot many SQL insert variations. You can safely test any Step using the **Test** button. This will attempt to copy 10 rows not tested previously within a transaction that is always rolled back. Any SQL errors will show up, and give you chance to alter your mappings or FROM source as needed. When you're ready to perform an actual copy, use the **Run** button. To access the underlying SELECT and INSERT statements used, click the respective "Source SQL" and "Insert SQL" links. You can then paste those into your query window of choice to inspect and run as you need to.
 
 ![img](https://adamosoftware.blob.core.windows.net/images/91SMA9ULC1.png)
