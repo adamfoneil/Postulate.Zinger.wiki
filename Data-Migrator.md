@@ -29,3 +29,7 @@ Because migrations can take a long time, and errors may lead to frequent interru
 Moreover, because you'll likely start and stop Steps many times in the course of a large migration, it can help to see the overall progress in terms of the total and remaining (unmapped) number of rows. Use the **Progress** area in the lower right.
 
 ![img](https://adamosoftware.blob.core.windows.net/images/DTW7OUYTZZ.png)
+
+The Key Map table referred to above is what records every source row identity value along with its corresponding identity value in the target database. Normally, this table lives in the target database. The `SqlMigrator` creates and manages this table internally. However, for diagnostic capability from the source database, we have to copy the Key Map table to the source database periodically. So, if you've done several migration Steps or parts of Steps, click the **Import Key Map** link. Beware it can take a few seconds because it can have a lot of rows.
+
+![img](https://adamosoftware.blob.core.windows.net/images/E6H1LSIXSO.png)
