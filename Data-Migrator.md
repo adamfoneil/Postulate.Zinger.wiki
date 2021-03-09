@@ -25,3 +25,7 @@ In the course of a large migration, you will likely try and troubleshoot many SQ
 Because migrations can take a long time, and errors may lead to frequent interruptions, you can stop a migration at any time. When you start it again, it will automatically skip previously migrated rows.
 
 ![img](https://adamosoftware.blob.core.windows.net/images/04O3BFY8E4.png)
+
+Moreover, because you'll likely start and stop Steps many times in the course of a large migration, it can help to see the overall progress in terms of the total and remaining (unmapped) number of rows. Use the **Progress** area in the lower right.
+
+![img](https://adamosoftware.blob.core.windows.net/images/DTW7OUYTZZ.png)
